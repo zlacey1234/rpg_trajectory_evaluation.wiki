@@ -74,10 +74,6 @@ cd rpg_trajectory_evaluation
 ```
 
 Run the Analyze VIO script
-```
-python3 scripts/av_analyze_vio_trajectories.py   av_euroc_vio_mono_config.yaml --output_dir=./results/av_euroc_vio_mono --results_dir=./results/av_euroc_vio_mono --platform arm --odometry_error_per_dataset --plot_trajectories --rmse_table --rmse_boxplot --compare_all_abs_errors
-```
-
 
 ```
 python3 scripts/analyze_vio_trajectories.py   vio_mono_config.yaml --output_dir=./results/vio_mono --results_dir=./results/vio_mono --platform arm --odometry_error_per_dataset --plot_trajectories --rmse_table --rmse_boxplot --compare_all_abs_errors
