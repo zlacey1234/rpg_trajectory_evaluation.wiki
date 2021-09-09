@@ -1,7 +1,7 @@
 # Summary
 This page will explain the process of analyzing the results of the recorded rosbags of the Visual Inertial Odometry Algorithms accuracy performance on various rosbag recordings provided on the [EuRoC MAV Datasets](https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets). 
 
-The process of running the VIO algorithms on the ARM Architecture (SiSR2 Platform) via a Linux Computer or AV Laptop (Using LInux on a Virtual Machine) is documented on the [VIO Parameter Study on SiSR Instructions (996)](https://avwiki.avinc.com/pages/viewpage.action?pageId=621904272) AV Wiki Page.
+The process of running the VIO algorithms on the ARM Architecture (ARM Platform) via a AV Computer or Laptop (Using Linux on a Virtual Machine) is documented on the [VIO Parameter Study on SiSR Instructions (996)](https://avwiki.avinc.com/pages/viewpage.action?pageId=621904272) AV Wiki Page.
 
 # Important Notes from [VIO Parameter Study on SiSR Instructions (996)](https://avwiki.avinc.com/pages/viewpage.action?pageId=621904272) AV Wiki Page.
 
